@@ -18,7 +18,7 @@
 当前根目录配置为**极简版**，仅启用以下规则，其余客户端功能与界面保持原样：
 
 - **跳过开屏广告**（`/x/v2/splash/list`）
-- **移除主页顶部滚动推荐**（`/x/v2/feed/index?`，仅过滤 `banner_item`）
+- **移除主页顶部滚动推荐与信息流推广卡片**（`/x/v2/feed/index?`，过滤 `banner_item`、`ad_info` 及 `card_goto` 含 `ad` 的项）
 
 ## 使用方法（Quantumult X）
 
