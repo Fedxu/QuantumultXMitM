@@ -19,7 +19,6 @@
 
 - **跳过开屏广告**（`/x/v2/splash/list`）
 - **移除主页顶部滚动推荐**（`/x/v2/feed/index?`，仅过滤 `banner_item`）
-- **移除底部「会员购」按钮**（`/x/resource/show/tab`，仅过滤底部 `会员购` 入口，不动顶部 Tab 和底部其他按钮）
 
 ## 使用方法（Quantumult X）
 
